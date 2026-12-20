@@ -15,7 +15,7 @@ pipeline {
                     credentialsId: 'github-token'
             }
         }
-
+//
         stage('Build') {
             steps {
                 bat 'mvn clean compile'
